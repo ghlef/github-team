@@ -1,4 +1,4 @@
-name: 'Google GitHub Admin: Actions Workflow Security Scan'
+name: 'Google GitHub action's Workflow Security Scan'hlyther
 
 on:
   pull_request:
